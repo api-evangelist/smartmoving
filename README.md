@@ -1,4 +1,4 @@
-# SmartMoving (smartmoving)
+# SmartMoving
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,183 +64,127 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-SmartMoving is an all-in-one CRM and operations platform for moving companies, covering lead capture, sales and estimating, booking, dispatch and scheduling, storage, and customer follow-up. SmartMoving exposes a documented Open API (fronted by Azure API Management) to Growth Plan customers, authenticated with an `x-api-key` header, that reads and writes the platform's core CRM objects - customers, opportunities (quotes/estimates), leads, jobs (booked moves), payments, and follow-ups - plus a free, universally available Lead API for pushing new leads into an account from any lead provider or website. The API is offered in two tiers: Basic (read-only, for reporting and analytics) and Premium (read/write plus webhooks, for full integration and automation).
+SmartMoving is an all-in-one CRM and operations platform for moving companies, covering lead capture, sales and estimating, booking, dispatch and scheduling, storage, and customer follow-up. SmartMoving exposes a documented Open API (Azure API Management) to Growth Plan customers, authenticated with an x-api-key header, that reads and writes the platform's core CRM objects - customers, opportunities (quotes/estimates), leads, jobs/moves, payments, and follow-ups - plus a free, universally available Lead API for pushing new leads into an account from any lead provider or website. The API is offered in two tiers - Basic (read-only, for reporting and analytics) and Premium (read/write plus webhooks, for full integration and automation).
 
-**APIs.json:** [https://raw.githubusercontent.com/api-evangelist/smartmoving/refs/heads/main/apis.yml](https://raw.githubusercontent.com/api-evangelist/smartmoving/refs/heads/main/apis.yml)
+**Areas:** Moving Software · CRM · Field Service · Moving Company · Lead Management · Dispatch
 
-## Tags
+## SmartMoving on APIs.io
 
-- Moving Software
-- CRM
-- Field Service
-- Moving Company
-- Operations
-- Lead Management
-- Dispatch
+Everything profiled for SmartMoving is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/smartmoving/](https://apis.io/providers/smartmoving/)** — or go straight to one of the APIs or properties below.
 
-## Timestamps
+### APIs (6)
 
-- **Created:** 2026-07-04
-- **Modified:** 2026-07-04
+- [SmartMoving Customers API](https://apis.io/apis/smartmoving/smartmoving-customers-api/) — Customer (contact / account) records.
+- [SmartMoving Jobs API](https://apis.io/apis/smartmoving/smartmoving-jobs-api/) — Jobs (booked moves) attached to opportunities.
+- [SmartMoving Lead Provider API](https://apis.io/apis/smartmoving/smartmoving-lead-provider-api/) — Inbound lead intake from websites and third-party providers.
+- [SmartMoving Leads API](https://apis.io/apis/smartmoving/smartmoving-leads-api/) — Sales pipeline leads and their statuses.
+- [SmartMoving Opportunities API](https://apis.io/apis/smartmoving/smartmoving-opportunities-api/) — Sales opportunities - quotes and estimates.
+- [SmartMoving Reference Data API](https://apis.io/apis/smartmoving/smartmoving-reference-data-api/) — Account lookup data - branches, users, service types, referral sources.
 
-## APIs
+### Published properties
 
-### SmartMoving Customers API
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-List, retrieve, search, create, and update the customers (contacts / accounts) in a SmartMoving account, and read a customer's opportunities and storage accounts. Read operations are available on the Basic tier; create and update require the Premium tier.
+#### Agentic access (1)
 
-- **Human URL:** [https://smartmoving-prod-api-management.developer.azure-api.net/](https://smartmoving-prod-api-management.developer.azure-api.net/)
-- **Base URL:** `https://api.smartmoving.com/api`
+Which operations an agent can call, which act, and which need a human in the loop.
 
-#### Tags
+- [Smartmoving Agentic Access](https://apis.io/agentic-access/smartmoving/smartmoving-agentic-access/)
 
-- Customers
-- CRM
-- Contacts
+#### Collections (7)
 
-#### Properties
+Postman and Open Collection request collections.
 
-- [Documentation](https://help.smartmoving.com/en/articles/9739804-smartmoving-s-open-api)
-- [API Reference](https://smartmoving-prod-api-management.developer.azure-api.net/apis)
-- [OpenAPI](openapi/smartmoving-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/smartmoving.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/smartmoving.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+- [SmartMoving Open API](https://apis.io/collections/smartmoving/open-smartmoving/)
+- [SmartMoving Open Customers API](https://apis.io/collections/smartmoving/open-smartmoving-customers-api/)
+- [SmartMoving Open Customers Jobs API](https://apis.io/collections/smartmoving/open-smartmoving-jobs-api/)
+- [SmartMoving Open Customers Lead Provider API](https://apis.io/collections/smartmoving/open-smartmoving-lead-provider-api/)
+- [SmartMoving Open Customers Leads API](https://apis.io/collections/smartmoving/open-smartmoving-leads-api/)
+- [SmartMoving Open Customers Opportunities API](https://apis.io/collections/smartmoving/open-smartmoving-opportunities-api/)
+- [SmartMoving Open Customers Reference Data API](https://apis.io/collections/smartmoving/open-smartmoving-reference-data-api/)
 
-### SmartMoving Opportunities API
+#### Security (2)
 
-Retrieve opportunities (sales quotes / estimates) by ID or quote number, and read their associated jobs, payments, and follow-ups. Premium accounts can create follow-ups and jobs against an opportunity to automate the sales-to-booking workflow.
+Authentication, trust centre, and vulnerability disclosure.
 
-- **Human URL:** [https://smartmoving-prod-api-management.developer.azure-api.net/](https://smartmoving-prod-api-management.developer.azure-api.net/)
-- **Base URL:** `https://api.smartmoving.com/api`
+- [Smartmoving Authentication](https://apis.io/security/smartmoving/smartmoving-authentication/)
+- [Smartmoving Domain Security](https://apis.io/security/smartmoving/smartmoving-domain-security/)
 
-#### Tags
+#### Plans and pricing (1)
 
-- Opportunities
-- Quotes
-- Estimates
+Published plans, tiers and prices.
 
-#### Properties
+- [Smartmoving Plans Pricing](https://apis.io/plans/smartmoving/smartmoving-plans-pricing/)
 
-- [Documentation](https://help.smartmoving.com/en/articles/9739804-smartmoving-s-open-api)
-- [API Reference](https://smartmoving-prod-api-management.developer.azure-api.net/apis)
-- [OpenAPI](openapi/smartmoving-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/smartmoving.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/smartmoving.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+#### Rate limits (1)
 
-### SmartMoving Leads API
+Published request limits.
 
-List and retrieve leads with pagination, read the set of available lead statuses, and (Premium) list leads assigned to a given salesperson - the read surface over the top of the sales pipeline that feeds reporting and routing integrations.
+- [Smartmoving Rate Limits](https://apis.io/rate-limits/smartmoving/smartmoving-rate-limits/)
 
-- **Human URL:** [https://smartmoving-prod-api-management.developer.azure-api.net/](https://smartmoving-prod-api-management.developer.azure-api.net/)
-- **Base URL:** `https://api.smartmoving.com/api`
+#### FinOps (1)
 
-#### Tags
+What the API costs to run, by operation.
 
-- Leads
-- Sales
-- Pipeline
+- [Smartmoving Finops](https://apis.io/finops/smartmoving/smartmoving-finops/)
 
-#### Properties
+## Where to find this API
 
-- [Documentation](https://help.smartmoving.com/en/articles/9739804-smartmoving-s-open-api)
-- [API Reference](https://smartmoving-prod-api-management.developer.azure-api.net/apis)
-- [OpenAPI](openapi/smartmoving-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/smartmoving.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/smartmoving.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### SmartMoving Lead Provider API
-
-Push new leads into a SmartMoving account from any website or third-party lead provider by POSTing to `/leads/from-provider/v2`. Authenticated by a per-source `providerKey` query parameter (not the Open API key) and free on every SmartMoving plan, with fields for contact, move details, origin and destination addresses, referral source, and UTM tracking.
-
-- **Human URL:** [https://help.smartmoving.com/en/articles/3994387-smartmoving-lead-api-integration-guide](https://help.smartmoving.com/en/articles/3994387-smartmoving-lead-api-integration-guide)
-- **Base URL:** `https://api.smartmoving.com/api`
-
-#### Tags
-
-- Lead Intake
-- Webhook
-- Ingestion
-
-#### Properties
-
-- [Documentation](https://help.smartmoving.com/en/articles/3994387-smartmoving-lead-api-integration-guide)
-- [Documentation](https://help.smartmoving.com/en/articles/4547622-lookup-a-provider-key-api-link)
-- [OpenAPI](openapi/smartmoving-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/smartmoving.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/smartmoving.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### SmartMoving Jobs & Moves API
-
-Read the jobs (booked moves) attached to an opportunity and, on the Premium tier, create a job against an opportunity or delete a job - the surface that keeps external dispatch, project-management, and calendar tools in sync with SmartMoving's schedule.
-
-- **Human URL:** [https://smartmoving-prod-api-management.developer.azure-api.net/](https://smartmoving-prod-api-management.developer.azure-api.net/)
-- **Base URL:** `https://api.smartmoving.com/api`
-
-#### Tags
-
-- Jobs
-- Moves
-- Dispatch
-
-#### Properties
-
-- [Documentation](https://help.smartmoving.com/en/articles/9739804-smartmoving-s-open-api)
-- [API Reference](https://smartmoving-prod-api-management.developer.azure-api.net/apis)
-- [OpenAPI](openapi/smartmoving-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/smartmoving.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/smartmoving.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### SmartMoving Reference Data API
-
-Read the lookup/reference data an account is configured with - branches (locations), users (staff / salespeople), service types, and referral sources - so integrations can resolve and route by branch, assign salespeople, and map external categories to SmartMoving values. Lead statuses are confirmed; the remaining reference collections are modeled from the documented data model pending developer-portal confirmation.
-
-- **Human URL:** [https://smartmoving-prod-api-management.developer.azure-api.net/](https://smartmoving-prod-api-management.developer.azure-api.net/)
-- **Base URL:** `https://api.smartmoving.com/api`
-
-#### Tags
-
-- Reference Data
-- Branches
-- Users
-
-#### Properties
-
-- [Documentation](https://help.smartmoving.com/en/articles/9739804-smartmoving-s-open-api)
-- [API Reference](https://smartmoving-prod-api-management.developer.azure-api.net/apis)
-- [OpenAPI](openapi/smartmoving-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/smartmoving.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/smartmoving.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### SmartMoving Webhooks API
-
-Premium-tier outbound webhooks that POST event notifications to a URL you register when records change in SmartMoving - across leads, jobs, payments, documents, and customers - so external systems react in near real time instead of polling. Webhooks are server-to-endpoint HTTP callbacks, not a bidirectional WebSocket transport.
-
-- **Human URL:** [https://smartmoving-prod-api-management.developer.azure-api.net/webhook-document](https://smartmoving-prod-api-management.developer.azure-api.net/webhook-document)
-- **Base URL:** `https://api.smartmoving.com/api`
-
-#### Tags
-
-- Webhooks
-- Events
-- Automation
-
-#### Properties
-
-- [Documentation](https://smartmoving-prod-api-management.developer.azure-api.net/webhook-document)
-- [Documentation](https://help.smartmoving.com/en/articles/9739804-smartmoving-s-open-api)
-- [OpenAPI](openapi/smartmoving-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-
-## Common Properties
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://www.smartmoving.com)
-- [LinkedIn](https://www.linkedin.com/company/smartmoving-software)
 - [Documentation](https://help.smartmoving.com/en/articles/9739804-smartmoving-s-open-api)
-- [Developer Portal](https://smartmoving-prod-api-management.developer.azure-api.net/)
-- [Plans](plans/smartmoving-plans-pricing.yml)
-- [Rate Limits](rate-limits/smartmoving-rate-limits.yml)
-- [Fin Ops](finops/smartmoving-finops.yml)
+- [Blog](https://www.smartmoving.com/blog/rss.xml)
 
-## Maintainers
+## API Evangelist rating
 
-**FN:** Kin Lane
-**Email:** kin@apievangelist.com
+**Kin Score 26.8** — thin · rubric 0.24.0 · scored 2026-10-17
+
+| Facet | Score |
+|---|---|
+| Discoverability | 66.1 |
+| Contract quality | 41.8 |
+| Contract governance | 0.0 |
+| Operational transparency | 7.9 |
+| Developer ergonomics | 41.7 |
+| Access clarity | 7.9 |
+
+**Agent readiness 17.9** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | — |
+| MCP Server | — |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | derived (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+
+**Regulatory alignment 11.8** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/smartmoving/](https://apis.io/providers/smartmoving/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for SmartMoving: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/smartmoving/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
