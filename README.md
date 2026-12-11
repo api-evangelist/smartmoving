@@ -66,7 +66,7 @@
 
 SmartMoving is an all-in-one CRM and operations platform for moving companies, covering lead capture, sales and estimating, booking, dispatch and scheduling, storage, and customer follow-up. SmartMoving exposes a documented Open API (Azure API Management) to Growth Plan customers, authenticated with an x-api-key header, that reads and writes the platform's core CRM objects - customers, opportunities (quotes/estimates), leads, jobs/moves, payments, and follow-ups - plus a free, universally available Lead API for pushing new leads into an account from any lead provider or website. The API is offered in two tiers - Basic (read-only, for reporting and analytics) and Premium (read/write plus webhooks, for full integration and automation).
 
-**Areas:** Moving Software · CRM · Field Service · Moving Company · Lead Management · Dispatch
+**Areas:** Moving Software · CRM · Field Service Management · Moving Company · Lead Management · Dispatch
 
 ## SmartMoving on APIs.io
 
@@ -89,7 +89,28 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Smartmoving Agentic Access](https://apis.io/agentic-access/smartmoving/smartmoving-agentic-access/)
+- [SmartMoving Agentic Access](https://apis.io/agentic-access/smartmoving/smartmoving-agentic-access/)
+
+#### JSON Schema (10)
+
+The data models the API reads and writes.
+
+- [Branch](https://apis.io/schemas/smartmoving/smartmoving-branch/)
+- [Customer](https://apis.io/schemas/smartmoving/smartmoving-customer/)
+- [CustomerList](https://apis.io/schemas/smartmoving/smartmoving-customer-list/)
+- [Job](https://apis.io/schemas/smartmoving/smartmoving-job/)
+- [Lead](https://apis.io/schemas/smartmoving/smartmoving-lead/)
+- [LeadList](https://apis.io/schemas/smartmoving/smartmoving-lead-list/)
+- [Opportunity](https://apis.io/schemas/smartmoving/smartmoving-opportunity/)
+- [Payment](https://apis.io/schemas/smartmoving/smartmoving-payment/)
+- [ProviderLead](https://apis.io/schemas/smartmoving/smartmoving-provider-lead/)
+- [User](https://apis.io/schemas/smartmoving/smartmoving-user/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Smartmoving Context](https://apis.io/jsonld/smartmoving/smartmoving-context/)
 
 #### Collections (7)
 
@@ -103,30 +124,36 @@ Postman and Open Collection request collections.
 - [SmartMoving Open Customers Opportunities API](https://apis.io/collections/smartmoving/open-smartmoving-opportunities-api/)
 - [SmartMoving Open Customers Reference Data API](https://apis.io/collections/smartmoving/open-smartmoving-reference-data-api/)
 
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [SmartMoving API Rules](https://apis.io/rules/smartmoving/smartmoving-rules/)
+
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Smartmoving Authentication](https://apis.io/security/smartmoving/smartmoving-authentication/)
-- [Smartmoving Domain Security](https://apis.io/security/smartmoving/smartmoving-domain-security/)
+- [SmartMoving Authentication](https://apis.io/security/smartmoving/smartmoving-authentication/)
+- [SmartMoving Domain Security](https://apis.io/security/smartmoving/smartmoving-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Smartmoving Plans Pricing](https://apis.io/plans/smartmoving/smartmoving-plans-pricing/)
+- [SmartMoving Plans Pricing](https://apis.io/plans/smartmoving/smartmoving-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Smartmoving Rate Limits](https://apis.io/rate-limits/smartmoving/smartmoving-rate-limits/)
+- [SmartMoving Rate Limits](https://apis.io/rate-limits/smartmoving/smartmoving-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Smartmoving Finops](https://apis.io/finops/smartmoving/smartmoving-finops/)
+- [SmartMoving Finops](https://apis.io/finops/smartmoving/smartmoving-finops/)
 
 ## Where to find this API
 
@@ -134,22 +161,26 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.smartmoving.com)
 - [Documentation](https://help.smartmoving.com/en/articles/9739804-smartmoving-s-open-api)
+- [Getting started](http://help.smartmoving.com/en/articles/13553177-how-to-prepare-for-smartmoving-onboarding-and-kickoff)
+- [Pricing](https://www.smartmoving.com/pricing)
+- [Support](https://help.smartmoving.com/en/)
 - [Blog](https://www.smartmoving.com/blog/rss.xml)
+- [Privacy policy](https://www.smartmoving.com/privacy-policy)
 
 ## API Evangelist rating
 
-**Kin Score 26.8** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 28.1** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.1 |
-| Contract quality | 41.8 |
-| Contract governance | 0.0 |
-| Operational transparency | 7.9 |
+| Contract quality | 45.6 |
+| Contract governance | 13.6 |
+| Operational transparency | 7.1 |
 | Developer ergonomics | 41.7 |
-| Access clarity | 7.9 |
+| Access clarity | 6.4 |
 
-**Agent readiness 17.9** — agent-aware
+**Agent readiness 23.9** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -159,7 +190,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
-| Error Semantics | — |
+| Error Semantics | verified |
 | OpenAPI Examples | — |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
@@ -172,8 +203,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 11.8** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 5.9** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/smartmoving/](https://apis.io/providers/smartmoving/).
 
